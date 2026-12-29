@@ -111,7 +111,7 @@ job_market_intelligence_system/
 ### 1. Clone the repository
 
 ```bash
-git clone <https://github.com/Vanshikaagoyall/job_intelligence_market_system.git>
+git clone https://github.com/Vanshikaagoyall/job_market_intelligence_system.git
 cd job_market_intelligence_system
 ```
 
